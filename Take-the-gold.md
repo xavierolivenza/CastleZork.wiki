@@ -1,6 +1,8 @@
 The main story of the game is basic, you are a thief who must infiltrate in the castle to steal the
 great treasure hidden in there.
+
 The map of my game is like that:
+
 Path:
 The best route is to leave the tower 1 go to the east corridor to pick up the two poison gas grenades,
 return to the tower 1, go to the south corridor, picking the katana that the armor is holding, then kill
@@ -15,8 +17,10 @@ explosive witch is on the table, then you should to the north corridor and final
 room where there are four guards. You must kill them with the last gas grenade, it happens the same
 as the tower 4 with the sword. Finally you can place the explosive on the wall behind the throne for
 access to secret treasure chamber.
+
 Special feature:
 You need the gas mask to survive when you throw the venom gas grenades.
+
 Win/Lose:
 To win you must find the treasure and lost if you kill a guard, which is achieved by not getting into
 the throne room or tower 4 without gas grenades to attack them or enter the north aisle unshielded
