@@ -1,4 +1,3 @@
-Welcome to the CastleZork wiki!
 The main story of the game is basic, you are a thief who must infiltrate in the castle to steal the
 great treasure hidden in there.
 The map of my game is like that:
