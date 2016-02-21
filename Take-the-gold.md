@@ -2,7 +2,7 @@ The main story of the game is basic, you are a thief who must infiltrate in the 
 great treasure hidden in there.
 
 The map of my game is like that:
-![Map](https://drive.google.com/file/d/0B_8GXZQr3sZCSnRNakhxUXBJdjQ/view)
+![Map](https://raw.githubusercontent.com/xavierolivenza/CastleZork/master/Map.jpg)
 
 Path:
 The best route is to leave the tower 1 go to the east corridor to pick up the two poison gas grenades,
