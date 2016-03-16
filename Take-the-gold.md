@@ -3,6 +3,7 @@ great treasure hidden in there.
 
 The map of my game is like that:
 ![Map](https://raw.githubusercontent.com/xavierolivenza/CastleZork/master/Map.jpg)
+The only door that you can open and close is the one between North corridor and Tower 4.
 
 Path:
 The best route is to leave the tower 1 go to the east corridor to pick up the two poison gas grenades,
